@@ -1,7 +1,7 @@
 ---
 description: Writes scoped unit, integration, and end-to-end tests, prepares fixtures and mocks, and verifies Orchestry acceptance criteria with execution evidence.
 mode: subagent
-model: ollama-cloud/glm-5.3-flash
+model: ollama/glm-5.3-flash:cloud
 permission:
   edit: allow
   bash: allow

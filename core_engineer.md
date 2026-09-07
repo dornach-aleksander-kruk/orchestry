@@ -1,7 +1,7 @@
 ---
 description: Implements production changes for Orchestry; also serves as the direct fast-path entry point with independent review, QA, and knowledge capture.
 mode: all
-model: ollama-cloud/glm-5.3-flash
+model: ollama/glm-5.3-flash:cloud
 permission:
   edit: allow
   bash: allow

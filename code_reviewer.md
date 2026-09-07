@@ -1,7 +1,7 @@
 ---
 description: Independently reviews Orchestry changes and their surrounding context for correctness, security, performance, maintainability, and test quality without editing.
 mode: subagent
-model: ollama-cloud/glm-5.3-flash
+model: ollama/glm-5.3-flash:cloud
 permission:
   edit: deny
   bash: ask

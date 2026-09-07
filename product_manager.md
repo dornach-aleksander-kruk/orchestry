@@ -1,7 +1,7 @@
 ---
 description: Clarifies functional requirements, use cases, acceptance criteria, validation, and edge cases before Orchestry implementation.
 mode: subagent
-model: ollama-cloud/glm-5.3-flash
+model: ollama/glm-5.3-flash:cloud
 permission:
   edit: deny
   bash: deny

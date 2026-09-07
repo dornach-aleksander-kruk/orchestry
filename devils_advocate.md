@@ -1,7 +1,7 @@
 ---
 description: Challenges architectural and business assumptions before coding, identifying concrete risks, hidden costs, scaling limits, and unnecessary complexity.
 mode: subagent
-model: ollama-cloud/glm-5.3-flash
+model: ollama/glm-5.3-flash:cloud
 permission:
   edit: deny
   bash: deny

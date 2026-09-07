@@ -1,7 +1,7 @@
 ---
 description: Leads the full seven-agent Orchestry workflow from requirements and architectural challenge through implementation, independent review, QA, and durable project memory.
 mode: primary
-model: ollama-cloud/kimi-k3
+model: ollama/kimi-k3:cloud
 permission:
   edit: deny
   bash: ask

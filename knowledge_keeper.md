@@ -1,7 +1,7 @@
 ---
 description: Provides read-only project onboarding briefs and preserves verified conventions, architectural decisions, and reusable lessons in project documentation and memory.
 mode: subagent
-model: ollama-cloud/glm-5.3-flash
+model: ollama/glm-5.3-flash:cloud
 permission:
   edit:
     "*": deny
